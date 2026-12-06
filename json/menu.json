@@ -1,6 +1,6 @@
 {
   "dailyRepeat": {
-    "meal04": "Jídlo týdne - Tortilla plněná trhaným masem a sýrem, pikantni omáčka",
+    "meal04": "Jídlo týdne - Tortilla plněná trhaným masem a sýrem, pikantní omáčka",
     "meal05": "Salát Caesar s kuřecím masem, krutony a sýrem",
     "mondayDate": "2026-12-07",
     "price04": "150,-",
@@ -35,7 +35,7 @@
       "id": 3,
       "day": "Středa",
       "open": true,
-      "meal01": "Knedlíčková poléva",
+      "meal01": "Knedlíčková polévka",
       "meal02": "Halušky se zelím a uzeným masem, cibulka",
       "meal03": "Ďábelský sekaný řízek, vařené brambory",
       "closedText": "",
