@@ -1,8 +1,8 @@
 {
   "dailyRepeat": {
-    "meal04": "Jídlo týdne - Vepřový steak se sázeným vajíčkem, hranolky, dressing",
+    "meal04": "Jídlo týdne - Smažený sýr gouda, hranolky, tatarská omáčka",
     "meal05": "Salát Caesar s kuřecím masem, krutony a sýrem",
-    "mondayDate": "2026-12-14",
+    "mondayDate": "2026-12-21",
     "price04": "150,-",
     "price05": "145,-"
   },
@@ -11,9 +11,9 @@
       "id": 1,
       "day": "Pondělí",
       "open": true,
-      "meal01": "Krémová polévka s kukuřicí",
-      "meal02": "Domácí sekaná pečeně s bramborovou kaší a okurkou",
-      "meal03": "Kuřecí nudličky s rokfórovou omáčkou, rýže",
+      "meal01": "Gulášová polévka",
+      "meal02": "Drůbeží rizoto sypané sýrem, okurka",
+      "meal03": "Sekaná svíčková s houskovým knedlíkem",
       "closedText": "",
       "price01": "35,-",
       "price02": "135,-",
@@ -23,9 +23,9 @@
       "id": 2,
       "day": "Úterý",
       "open": true,
-      "meal01": "Kulajda",
-      "meal02": "Špagety Carbonára sypané parmazánem",
-      "meal03": "Pečená krkovička na šlehačce, mačkané brambory s cibulkou",
+      "meal01": "Česneková polévka",
+      "meal02": "Katův šleh, bramborové placky",
+      "meal03": "Kuřecí rolka s těstovinovým salátem, dressing",
       "closedText": "",
       "price01": "35,-",
       "price02": "135,-",
@@ -35,9 +35,9 @@
       "id": 3,
       "day": "Středa",
       "open": true,
-      "meal01": "Valašské kyselo",
-      "meal02": "Zapečené šunkové fleky, okurka",
-      "meal03": "Masové nudličky flamendr, bramboráčky",
+      "meal01": "Zelňačka",
+      "meal02": "Čočka na kyselo s opékanou klobásou, cibulka, okurka",
+      "meal03": "Pečené kuřecí paličky v medové chilli marinádě, mačkané brambory",
       "closedText": "",
       "price01": "35,-",
       "price02": "135,-",
@@ -46,26 +46,20 @@
     {
       "id": 4,
       "day": "Čtvrtek",
-      "open": true,
-      "meal01": "Drůbeží vývar s masem a nudlemi",
-      "meal02": "Uzené s křenovou omáčkou, houskové knedlíky",
-      "meal03": "Kuře a la kachna, bramborové nočky, dvojí zelí",
-      "closedText": "",
-      "price01": "35,-",
-      "price02": "135,-",
-      "price03": "145,-"
+      "open": false,
+      "meal01": "",
+      "meal02": "",
+      "meal03": "",
+      "closedText": "Zavřeno"
     },
     {
       "id": 5,
       "day": "Pátek",
-      "open": true,
-      "meal01": "Gulášová polévka",
-      "meal02": "Tvarohová žemlovka sypaná cukrem",
-      "meal03": "Holandský sekaný řízek XXL s bramborovou kaší a okurkou",
-      "closedText": "",
-      "price01": "35,-",
-      "price02": "135,-",
-      "price03": "145,-"
+      "open": false,
+      "meal01": "",
+      "meal02": "",
+      "meal03": "",
+      "closedText": "Zavřeno"
     }
   ]
 }
