@@ -1,8 +1,8 @@
 {
   "dailyRepeat": {
-    "meal04": "Jídlo týdne - Smažený sýr gouda, hranolky, tatarská omáčka",
+    "meal04": "Jídlo týdne - Smažené sýrové duo, hranolky, tatarská omáčka",
     "meal05": "Salát Caesar s kuřecím masem, krutony a sýrem",
-    "mondayDate": "2026-12-21",
+    "mondayDate": "2026-12-28",
     "price04": "150,-",
     "price05": "145,-"
   },
@@ -11,9 +11,9 @@
       "id": 1,
       "day": "Pondělí",
       "open": true,
-      "meal01": "Gulášová polévka",
-      "meal02": "Drůbeží rizoto sypané sýrem, okurka",
-      "meal03": "Sekaná svíčková s houskovým knedlíkem",
+      "meal01": "Čočková polévka",
+      "meal02": "Kuřecí paličky v těstíčku Diablito, mačkané brambory s cibulkou",
+      "meal03": "Kuřecí rolka s nivou a šunkou, bramborové rosti",
       "closedText": "",
       "price01": "35,-",
       "price02": "135,-",
@@ -23,9 +23,9 @@
       "id": 2,
       "day": "Úterý",
       "open": true,
-      "meal01": "Česneková polévka",
-      "meal02": "Katův šleh, bramborové placky",
-      "meal03": "Kuřecí rolka s těstovinovým salátem, dressing",
+      "meal01": "Bramborová polévka",
+      "meal02": "Guláš palivec, houskové knedlíky",
+      "meal03": "Burritos mexicanos s pikantní omáčkou",
       "closedText": "",
       "price01": "35,-",
       "price02": "135,-",
@@ -34,14 +34,11 @@
     {
       "id": 3,
       "day": "Středa",
-      "open": true,
-      "meal01": "Zelňačka",
-      "meal02": "Čočka na kyselo s opékanou klobásou, cibulka, okurka",
-      "meal03": "Pečené kuřecí paličky v medové chilli marinádě, mačkané brambory",
-      "closedText": "",
-      "price01": "35,-",
-      "price02": "135,-",
-      "price03": "145,-"
+      "open": false,
+      "meal01": "",
+      "meal02": "",
+      "meal03": "",
+      "closedText": "Zavřeno"
     },
     {
       "id": 4,
